@@ -92,4 +92,4 @@ author_profile: true
 
 ## Personal Resources
 
-- [2026 年度考核工作汇报（密码访问）]({{ '/files/annual-review-2026.html' | relative_url }})
+- [2026 Annual Review Presentation]({{ '/files/annual-review-2026.html' | relative_url }})
