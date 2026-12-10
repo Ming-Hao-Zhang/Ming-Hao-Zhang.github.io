@@ -88,3 +88,8 @@ author_profile: true
 
 - **[Extract data from charts](https://automeris.io/wpd/)**
 
+---
+
+## Personal Resources
+
+- [2026 年度考核工作汇报（密码访问）]({{ '/files/annual-review-2026.html' | relative_url }})
